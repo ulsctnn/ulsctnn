@@ -1,115 +1,64 @@
 # Hi, I'm Ulaş 👋
 
-I'm a Computer Engineering graduate and a passionate software developer focused on building scalable, real-world applications with strong backend systems and clean, modern frontends.
+**Full-Stack Developer** · founder of [HypTech Studio](https://hyptech.studio) · Antalya, Turkey
+EU citizen, open to remote roles in the EU and on-site/hybrid roles in Turkey.
 
-I enjoy turning complex problems into simple, efficient solutions and continuously improving myself by working on APIs, dashboards, automation tools and modern web applications.
-
----
-
-## 🚀 About Me
-
-* 💻 Full-stack developer with a strong backend focus
-* ⚙️ Experienced in RESTful API development and real-time systems
-* 📊 Building data-driven applications, dashboards and trading systems
-* 🎨 Creating clean, responsive and modern frontend experiences
-* 🔄 Writing clean, maintainable and scalable code
-* 🌍 Fluent in English, open to international opportunities
-* 🧠 Fast learner, adaptable and solution-oriented
+I build production web applications end to end with **TypeScript, React, Next.js, Node.js and PostgreSQL**, and AI systems in **Python**. Since 2025 I've shipped 7 production sites and apps for clients in healthcare, insurance, travel, construction, hospitality and creative industries, usually in about 10 days, each scoring 100/100 on Lighthouse SEO.
 
 ---
 
-## 🛠️ Tech Stack
+## ⭐ Featured: [Lore](https://github.com/ulsctnn/lore)
 
-### Backend
+**Permission-aware RAG over a company's internal knowledge.** Ask questions across Notion, Slack and Google Drive and get streamed answers with citations, built only from documents you're allowed to read.
 
-* Go / Gin
-* Python / Flask
-* Node.js / Express
-* RESTful APIs
-* JWT Authentication
+- **Access control enforced twice:** an ACL filter in every retrieval query, and PostgreSQL row-level security with restrictive policies underneath
+- **Hybrid retrieval:** pgvector (HNSW) + full-text search, Reciprocal Rank Fusion, cross-encoder reranking
+- **Measured, not claimed:** 51-question golden dataset across 16 personas, a CI gate on permission leakage, generated eval reports
 
-### Frontend
+| Retrieval config | Recall@5 | MRR | Permission leakage |
+|---|---|---|---|
+| vector only | 0.963 | 0.894 | 0 |
+| full-text only | 0.935 | 0.811 | 0 |
+| **hybrid (RRF)** | **1.000** | **0.940** | **0** |
 
-* React
-* Next.js
-* Angular
-* TypeScript
-* Tailwind CSS
-
-### Database
-
-* PostgreSQL
-* MySQL
-* SQLite
-* Supabase
-
-### Tools & Deployment
-
-* Git & GitHub
-* Docker
-* Linux
-* Postman
-* Netlify / Vercel
+`Python` `FastAPI` `PostgreSQL` `pgvector` `Celery` `Redis` `Next.js` `TypeScript` `Docker` `GitHub Actions`
 
 ---
 
-## 📌 My Projects
+## 🛠️ Client work
 
-### 🛡️ Önal Sigorta
+| Project | What | Stack | |
+|---|---|---|---|
+| **ExpressVisa** | Visa application platform: 11-language application wizard, admin panel, encrypted applicant data, email verification, CI with tests | Next.js, TypeScript, Supabase, Vitest | [live](https://expressvisa.app) |
+| **Dr. Hasan Celep** | Medical clinic website in 5 languages on Cloudflare Workers, KVKK-compliant | Next.js, next-intl, OpenNext | [live](https://drhasancelep.com) |
+| **Noir Tattoo Studio** | Multilingual portfolio and booking site with a server-side contact API and bot protection | Next.js, next-intl, Resend, hCaptcha | [live](https://noirtattoostudio.com) · [code](https://github.com/ulsctnn/noirtattoo) |
+| **Önal Sigorta** | Corporate site for an insurance agency founded in 1975: service catalogue, JSON-LD, legal pages | Next.js (static export), Tailwind | [live](https://onalsigorta.net) · [code](https://github.com/ulsctnn/onalsigorta) |
+| **Deniz Tattoos** | Artist portfolio in 3 languages with lightbox gallery and WhatsApp booking | Next.js, Framer Motion | [live](https://www.deniztattoos.com) · [code](https://github.com/ulsctnn/deniztattoo) |
+| **Dinç Yatırım İnşaat** | Bilingual construction company site with project portfolio | React, Vite, i18next, EmailJS | [live](https://dincyatiriminsaat.com) · [code](https://github.com/ulsctnn/dincyatiriminsaat) |
+| **HypTech Studio** | My studio's site: prerendered React, geo-aware language routing at the edge, Three.js hero | React, Vite, Cloudflare Workers | [live](https://hyptech.studio) · [code](https://github.com/ulsctnn/hyptech) |
 
-🌐 https://www.onalsigorta.net
+## 🧪 Other projects
 
-Corporate insurance agency website — modern, responsive design showcasing services and contact channels.
-
----
-
-### 🖤 Noir Tattoo Studio
-
-🌐 https://noirtattoostudio.com
-
-Tattoo studio portfolio site — dark aesthetic, gallery-driven showcase and booking flow.
-
----
-
-### 🏗️ Dinç Yatırım İnşaat Website
-
-🌐 https://www.dincyatiriminsaat.com
-
-A modern corporate construction and real estate investment website built with React, Vite and Tailwind CSS. Features SEO optimization, multilingual support, EmailJS contact form and responsive design.
+- **[TradeMaster](https://github.com/ulsctnn/TradeMaster)** · real-time forex signal dashboard (Python, Flask, SQLite)
+- **[JavaAi](https://github.com/ulsctnn/JavaAi)** · AI-assisted Java quiz and learning app (Python, Flask)
+- **[ulascetinweb](https://github.com/ulsctnn/ulascetinweb)** · personal portfolio with a FastAPI backend and admin panel
+- **Lumos G7XCam** · cross-platform camera app with real-time filters (React Native, Expo, Vision Camera, Skia), in progress
 
 ---
 
-### 🚀 TradeMaster – Forex Signal Dashboard
+## 🧰 Tech stack
 
-🔗 https://github.com/ulsctnn/TradeMaster
+[![Stack](https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,fastapi,flask,postgres,supabase,redis,docker,githubactions,tailwind,vite,threejs,vercel,netlify,cloudflare)](https://skillicons.dev)
 
-A real-time trading signal platform with a custom backend, dashboard interface, signal tracking logic and market data integrations.
-
----
-
-### 🤖 AI-Powered Java Quiz Application
-
-🔗 https://github.com/ulsctnn/JavaAi
-
-An interactive quiz system designed to help users learn Java with AI-powered feedback and structured practice.
-
----
-
-### 🌐 Personal Portfolio Website
-
-🔗 https://github.com/ulsctnn/UlasCetinWeb
-
-A modern and responsive portfolio website built to showcase my projects, skills and developer profile.
-
----
+| | |
+|---|---|
+| **Frontend** | React, Next.js (App Router), React Native, Expo, Tailwind CSS, Framer Motion, GSAP, Three.js |
+| **Backend** | Node.js, Express, FastAPI, Flask, REST APIs, JWT, Celery |
+| **Data** | PostgreSQL, pgvector, Supabase, Row-Level Security, SQLAlchemy, Redis, SQLite, MySQL |
+| **AI** | RAG, hybrid search, embeddings, reranking, LLM evaluation, Claude API, Ollama |
+| **DevOps** | Docker, GitHub Actions, Vercel, Netlify, Cloudflare Workers |
+| **Also worked with** | Go (Gin), Angular, Java, PHP |
 
 ## 📫 Contact
 
-* 📧 [ulascetinbusiness@gmail.com](mailto:ulascetinbusiness@gmail.com)
-* GitHub: https://github.com/ulsctnn
-
----
-
-## ⚡ Vision
-
-I aim to build powerful, scalable systems and work on projects that create real impact. I'm always open to new opportunities, collaborations and challenges where I can grow as a developer and contribute with meaningful solutions.
+[ulascetinbusiness@gmail.com](mailto:ulascetinbusiness@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ula%C5%9F-%C3%A7etin-2462a0305/) · [hyptech.studio](https://hyptech.studio)
