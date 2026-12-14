@@ -1,7 +1,7 @@
 # Hi, I'm Ulaş 👋
 
 **Full-Stack Developer** · founder of [HypTech Studio](https://hyptech.studio) · Antalya, Turkey
-EU citizen, open to remote roles in the EU and on-site/hybrid roles in Turkey.
+EU citizen (no visa sponsorship needed), open to relocation and remote work.
 
 I build production web applications end to end with **TypeScript, React, Next.js, Node.js and PostgreSQL**, and AI systems in **Python**. Since 2025 I've shipped 7 production sites and apps for clients in healthcare, insurance, travel, construction, hospitality and creative industries, usually in about 10 days, each scoring 100/100 on Lighthouse SEO.
 
