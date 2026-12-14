@@ -57,7 +57,7 @@ I build production web applications end to end with **TypeScript, React, Next.js
 | **Data** | PostgreSQL, pgvector, Supabase, Row-Level Security, SQLAlchemy, Redis, SQLite, MySQL |
 | **AI** | RAG, hybrid search, embeddings, reranking, LLM evaluation, Claude API, Ollama |
 | **DevOps** | Docker, GitHub Actions, Vercel, Netlify, Cloudflare Workers |
-| **Also worked with** | Go (Gin), Angular, Java, PHP |
+| **Also worked with** | Java, PHP |
 
 ## 📫 Contact
 
