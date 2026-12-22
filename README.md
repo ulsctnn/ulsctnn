@@ -61,4 +61,4 @@ I build production web applications end to end with **TypeScript, React, Next.js
 
 ## 📫 Contact
 
-[ulascetinbusiness@gmail.com](mailto:ulascetinbusiness@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ula%C5%9F-%C3%A7etin-2462a0305/) · [hyptech.studio](https://hyptech.studio)
+[ulascetinbusiness@gmail.com](mailto:ulascetinbusiness@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ulas-cetin/) · [hyptech.studio](https://hyptech.studio)
